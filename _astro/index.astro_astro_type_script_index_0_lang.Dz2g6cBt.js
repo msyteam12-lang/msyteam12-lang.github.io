@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/firsat.DpLzyrqS.js","_astro/dil-istemci.Cyae1em2.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DujfdzVc.js";document.querySelector(`#firsat-form`)&&e(()=>import(`./firsat.DpLzyrqS.js`),__vite__mapDeps([0,1]));

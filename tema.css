@@ -1,0 +1,5 @@
+:root{--z:#35dcc6;--v:#4a1ff0;--a:#cdeeff}
+:root[data-r="0"]{--z:#35dcc6;--v:#4a1ff0;--a:#cdeeff}
+:root[data-r="1"]{--z:#ff8768;--v:#3a14d6;--a:#ffe0d6}
+:root[data-r="2"]{--z:#c7adff;--v:#4d10c4;--a:#d5fbe9}
+:root[data-r="3"]{--z:#86cbff;--v:#3b1be0;--a:#ffe1ec}

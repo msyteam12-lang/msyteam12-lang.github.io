@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://msyteam12-lang.github.io/sitemap.xml
